@@ -5,6 +5,8 @@ Adone After EffectsのEffectsPlugin集のソース一式とバイナリです。
 趣味といっても僕自身日本のアニメ制作者なので業務に使ってます。
 
 CC2019用からgithubでバイナリーの配布も行います。  
+* [Fsplugins20202001.zip](https://bit.ly/2JeNE4l)   
+ファイル名間違えていますが2020/02/01版です
 
 # 変更点
 2020/03/20  
