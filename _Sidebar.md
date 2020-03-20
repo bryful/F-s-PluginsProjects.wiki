@@ -66,6 +66,7 @@
 * NamiGarasu
 * OutLine
 * Posterization8bit
+* Sanline
 * ScreenShakeDir
 * ScreenShakeMM
 * Star
