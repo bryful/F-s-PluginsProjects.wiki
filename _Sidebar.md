@@ -1,4 +1,4 @@
-## Cell
+## [Cell](https://github.com/bryful/F-s-PluginsProjects/wiki/ColorChange)
 * ColorChange
 * ColorChangeSimple
 * ColorKey
