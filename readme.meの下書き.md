@@ -8,11 +8,15 @@ CC2019用からgithubでバイナリーの配布も行います。
 **_DL_windowsbinary**フォルダの中に入っています。  
 
 * [Fsplugins2020726.zip](https://bit.ly/2OXxZJj)  
-7月26日版です。SDKをCC2020に変えてビルドしただけのものです。しばらく使ったら正式版にします。
-* [Fsplugins20202001.zip](https://bit.ly/3a2PrFc)  
-3月20日版です。現在最新のものです。
+7月26日版です。SDKをCC2020に変えてビルドしただけのものです。  
 
 # 変更点
+2020/08/15  
+コンパイラを VS2017からVS2019へ変更。  
+それに伴い、構造体メンバーのアライメントを16byteに変更。/Zp16  
+  
+grayToCountourLineを追加  
+  
 2020/07/26  
 CC2020 SDKに変更。  
   
@@ -44,16 +48,17 @@ CC2019 SDKに変更。
 * F's YuvControl.aex YUV版のRGBAコントロールです。
 
 # 開発環境
-Visual studio 2017 Community 2017 C++
-AfterEffectsSDK CC2019
-SDKはCC2019を使用していますが、CS4/CS6のSDKでもbuild可能です。
+Visual studio 2017 Community 2017 C++ or Visual studio 2019 Community 2017 C++
+
+AfterEffectsSDK CC2020
+SDKはCC2020を使用していますが、CS4/CS6のSDKでもbuild可能です。  
 
 # Setup
 プロジェクト等はSDKフォルダ内のExampleフォルダ内へ配置してください。
 
 こんな感じです。
 
-        /AfterEffectsSDK CC2019    
+        /AfterEffectsSDK CC2019  
         └─Examples  
             ├─AEGP  
             ├─Effect  
@@ -74,7 +79,7 @@ SDKはCC2019を使用していますが、CS4/CS6のSDKでもbuild可能です�
 
 # 使い方
 
-SDKはCC2018/CC2019を想定していますが、CS6及びCC2019までのSDKでビルド可能です。
+SDKはCC2020を想定していますが、CS6及びCC2020までのSDKでビルド可能です。
   
 F's PluginsProjectsフォルダを各バージョンのExamplesフォルダに移動すればできます。
   
@@ -109,7 +114,7 @@ P関係のゲーム会社の方へ
 
 # Authors
 
-bry-ful(Hiroshi Furuhashi) http://bryful.yuzu.bz/  
+bry-ful(Hiroshi Furuhashi)  
 twitter:[bryful](https://twitter.com/bryful)  
 bryful@gmail.com  
 
